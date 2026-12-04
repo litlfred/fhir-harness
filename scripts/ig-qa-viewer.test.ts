@@ -36,7 +36,7 @@ describe("ig-qa-viewer", () => {
     const f = page.findings.find((x) => x.detail.startsWith("Constraint failed"))!;
     expect(f.where).toBe("input/fsh/patients.fsh:12:4 › StructureDefinition/test-patient: StructureDefinition.snapshot");
     expect(f.axes).toEqual({ file: "patients.fsh", resource: "StructureDefinition/test-patient" });
-    expect(f.content).toEqual({ path: "input/fsh/patients.fsh", rendered: "artifact/patients.html", view: "https://github.com/o/r/blob/abc/input/fsh/patients.fsh#L12", edit: "https://github.com/o/r/edit/abc/input/fsh/patients.fsh" });
+    expect(f.content).toEqual({ path: "input/fsh/patients.fsh", rendered: "artifact/patients.html", view: "https://github.com/o/r/blob/abc/input/fsh/patients.fsh#L12", edit: "https://github.com/o/r/edit/abc/input/fsh/patients.fsh", raw: "https://raw.githubusercontent.com/o/r/abc/input/fsh/patients.fsh", line: 12 });
     expect(f.run).toEqual({ report: "qa.html" });
     expect(page.links).toEqual([{ label: "FHIR QA page (Publisher layout)", href: "qa.html" }]);
     expect(page.findings.find((x) => x.check === "ig:review-prompt-injection")?.where).toBe("page index.md › text");
