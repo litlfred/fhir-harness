@@ -7,7 +7,7 @@ description: >
   hydration, the per-vendor differences, how errors surface, and the
   operations the library does not have. Written against a pinned upstream
   commit; read before calling a FHIR server from a SMART app built on it.
-input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 

@@ -5,8 +5,8 @@ description: >
   phases, each with an exit criterion that is measured rather than asserted,
   and the staleness contract that makes an AST-backed staging build honest.
   Read before starting any phase, and before claiming one is done.
-input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
-output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
+output: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 ---
 
 # ig-publisher-reduction

@@ -9,7 +9,7 @@ description: >
   decisions (`permit` | `deny` | `unknown`) across `decide()` / `permits()`,
   `odrl:obtainConsent` duties, IHE ITI-108 Consent Registry reads, and PROV-O
   decision records citing `Consent.id` and `Consent.meta.versionId`.
-input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
