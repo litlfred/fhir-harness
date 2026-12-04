@@ -7,6 +7,8 @@ description: >
   of the texts). Read when an IG site build refuses with "injection QA", when
   asked to review an IG's content for injection, or before changing the gate,
   its pattern rules or the browser's check in ast-resource.js.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/findings.schema.json
 ---
 
 # ig-content-qa

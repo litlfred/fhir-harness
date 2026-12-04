@@ -7,6 +7,8 @@ description: >
   is refused, and how to verify on the built CSS rather than on a log line.
   Read before theming an IG site, adding a theme to an IG instance, or
   concluding that a staged IG is unthemed.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # ig-site-theme

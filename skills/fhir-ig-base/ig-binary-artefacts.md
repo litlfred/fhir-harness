@@ -7,6 +7,8 @@ description: >
   for them. Measure a branch with ig-binary-audit before deciding anything.
   Read before configuring an IG's deploy or release step, before linking a
   download from a page, and before a pages branch grows past its size limit.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/findings.schema.json
 ---
 
 # ig-binary-artefacts
