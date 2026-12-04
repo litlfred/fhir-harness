@@ -7,8 +7,8 @@ description: >
   to test against, not instructions to read.
 tested-by:
   - schemas/ig-publisher-service-contract.test.ts
-input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
-output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
+output: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 ---
 
 # IG publisher + validator — the role's contract

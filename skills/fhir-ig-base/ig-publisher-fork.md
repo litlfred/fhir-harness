@@ -5,8 +5,8 @@ description: >
   Publisher — which repositories, what the AST must carry, what must not
   change, and the acceptance criteria. Read before forking, and before
   reporting a fork's work complete.
-input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
-output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
+output: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 ---
 
 # ig-publisher-fork

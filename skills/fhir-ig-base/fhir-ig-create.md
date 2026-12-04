@@ -13,7 +13,7 @@ description: >
   and whether to render it as a just-the-docs site. Use whenever a user asks
   to create, start, set up or stand up an IG, an implementation guide, or a
   FHIR guide, or an agent adopts an IG repository.
-input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+input: https://litlfred.github.io/bootstrap/v0/schemas/skills/shared/message.schema.json
 output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
