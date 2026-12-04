@@ -90,6 +90,12 @@ export interface IgQaViewerOptions {
   up?: string;
 }
 
+/** The raw text of a file on github.com, for the panel's source excerpt; another host gets none. */
+function rawOf(blob: string): { raw?: string } {
+  const m = /^https:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\/(.+)$/.exec(blob);
+  return m ? { raw: `https://raw.githubusercontent.com/${m[1]}/${m[2]}/${m[3]}` } : {};
+}
+
 /** The Publisher's messages, the Markdown left as text and the content review, as one {@link QaPage}. */
 export function qaPageFromIg(q: FhirQa, o: IgQaViewerOptions): QaPage {
   const up = o.up ?? "";
@@ -119,7 +125,7 @@ export function qaPageFromIg(q: FhirQa, o: IgQaViewerOptions): QaPage {
         detail: m.text,
         axes: { file: fileLabel(g.file), resource: resourceOf(m, g.file) },
         ...(g.file || rendered
-          ? { content: { ...(g.file ? { path: g.file } : {}), ...(rendered ? { rendered } : {}), ...(tracked ? { view: `${tracked}${m.line !== undefined ? `#L${m.line}` : ""}`, edit: tracked.replace("/blob/", "/edit/") } : {}) } }
+          ? { content: { ...(g.file ? { path: g.file } : {}), ...(rendered ? { rendered } : {}), ...(tracked ? { view: `${tracked}${m.line !== undefined ? `#L${m.line}` : ""}`, edit: tracked.replace("/blob/", "/edit/"), ...rawOf(tracked), ...(m.line !== undefined ? { line: m.line } : {}) } : {}) } }
           : {}),
         run: { report: `${up}qa.html` },
       });
