@@ -40,6 +40,8 @@ export const QA_PAGE_STRINGS = {
   summaryJson: "Summary (JSON)",
   messagesIntro: "Every message the Publisher reported, laid out as its own `qa.html` lays them out.",
   messagesJson: "Messages (JSON)",
+  viewer: "The same messages, and this site's other checks, in the integrated QA viewer, laid out as every other QA report in the harness is, with filters:",
+  viewerLink: "Integrated QA viewer",
   messagesTranslated: "Each message is shown in this page's language: in the IG Publisher's own translation where it has one, otherwise in a machine translation no person has reviewed. \"Show English\" shows the Publisher's original beside each.",
   whereUsed: "Where each translated string is used (JSON)",
   loading: "Loading the Publisher's messages…",
