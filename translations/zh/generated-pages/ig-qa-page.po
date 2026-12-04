@@ -83,6 +83,20 @@ msgctxt "messagesJson"
 msgid "Messages (JSON)"
 msgstr "消息（JSON）"
 
+#. origin: machine translation (agent, 2026-12-04); no person has reviewed it
+#. rendered at: <locale>/qa.html
+#: fhir-harness/scripts/ig-qa-page-i18n.ts QA_PAGE_STRINGS.viewer
+msgctxt "viewer"
+msgid "The same messages, and this site's other checks, in the integrated QA viewer, laid out as every other QA report in the harness is, with filters:"
+msgstr "相同的消息以及本站点的其他检查，显示在集成 QA 查看器中，布局与框架中所有其他 QA 报告相同，并带有筛选器："
+
+#. origin: machine translation (agent, 2026-12-04); no person has reviewed it
+#. rendered at: <locale>/qa.html
+#: fhir-harness/scripts/ig-qa-page-i18n.ts QA_PAGE_STRINGS.viewerLink
+msgctxt "viewerLink"
+msgid "Integrated QA viewer"
+msgstr "集成 QA 查看器"
+
 #. origin: machine translation (agent, 2026-11-14); no person has reviewed it
 #. rendered at: <locale>/qa.html
 #: fhir-harness/scripts/ig-qa-page-i18n.ts QA_PAGE_STRINGS.messagesTranslated

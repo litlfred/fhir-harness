@@ -171,6 +171,7 @@ import { AST_HISTORY_FILE, readAstHistory } from "./ig-ast-history.ts";
 import { copyDeclared, igReadScope, type IgReadScope } from "./ig-read-scope.ts";
 import { siteBuild, type SiteBuild, STAMP_FILE } from "./site-build-stamp.ts";
 import { buildQaPage, publishQaAssets } from "./ig-qa-page.ts";
+import { publishQaViewer } from "./ig-qa-viewer.ts";
 import { pageLocales } from "./ig-page-translations.ts";
 import { ACCEPT_UNREVIEWED_ENV, runGate, type ContentQaVerdict } from "./ig-content-qa.ts";
 import { annexesFor, artifactsFor, copyDocsInto, footerFor, githubEditBase, instanceNeeds, webpagePalette } from "./stage-ig-sites.ts";
@@ -793,6 +794,8 @@ export function compose(o: { docs: string; ig: string; baseurl: string; ast?: st
     if (r.qa === "written") {
       const n = publishQaAssets(qa, site);
       log(`${name}: QA report — FHIR QA ${qa.fhir.publisher ? "with" : "without"} the Publisher's summary; KG QA over ${qa.kg.instances.length} instance(s), ${n} record(s)`);
+      // The same QA in the integrated QA viewer, beside qa.html (`ig-qa-viewer.ts`).
+      log(`${name}: ${publishQaViewer(qa.fhir, site, { title: `${name} — QA report`, ...(qa.fhir.sourceBase ? { sourceBase: qa.fhir.sourceBase } : {}) })}`);
     }
     // The artefact pages draw the footer from JSON after load: the same
     // footer as every other page, links decided once (`igSiteFooter`).

@@ -45,6 +45,7 @@ import { QA_MESSAGES_FILE, QA_MESSAGES_SCHEMA, QA_ORIGIN_FILE, QA_ORIGIN_SCHEMA 
 import { markdownQaMarkdown, scanDir, type MarkdownFinding } from "./ig-markdown-qa.ts";
 import { pageRenderQaMarkdown } from "./ig-page-render-qa.ts";
 import { fetchPublisherBundles, readBundle, readOwnCatalogue, translateMessages, usageReport } from "./ig-publisher-i18n.ts";
+import { QA_VIEWER_FILE } from "./ig-qa-viewer.ts";
 import { HARNESS_TRANSLATIONS, qaScriptLabels, qaStrings, type Tr } from "./ig-qa-page-i18n.ts";
 
 /** Where the KG records are published under the site root. */
@@ -142,6 +143,8 @@ export function fhirQaMarkdown(q: FhirQa, o: { up?: string; t?: Tr; locale?: str
         `${t("messagesIntro")} [${t("messagesJson")}](${up}${FHIR_QA_ASSETS}/${qaMessagesFile(o.translated ? locale : "en")})`,
         "",
         ...(o.translated ? [`${t("messagesTranslated")} [${t("whereUsed")}](${up}${FHIR_QA_ASSETS}/${QA_I18N_USAGE_FILE})`, ""] : []),
+        `${t("viewer")} [${t("viewerLink")}](${up}${QA_VIEWER_FILE})`,
+        "",
         `<div class="ig-qa-publisher" markdown="0" data-summary="${up}${FHIR_QA_ASSETS}/${PUBLISHER_QA_FILE}" data-messages="${up}${FHIR_QA_ASSETS}/${qaMessagesFile(o.translated ? locale : "en")}" data-pages="${up}assets/ast-pages.json" data-artifacts="${up}${ARTIFACT_DIR}/"${q.sourceBase ? ` data-source="${q.sourceBase}"` : ""} data-labels="${escAttr(JSON.stringify(qaScriptLabels(locale, o.translationsDir)))}"><p>${escHtml(t("loading"))}</p><noscript><p>${escHtml(t("noscript"))}</p></noscript></div>`,
         `<script src="${up}${FHIR_QA_ASSETS}/${QA_MESSAGES_SCRIPT}"></script>`,
         "",
