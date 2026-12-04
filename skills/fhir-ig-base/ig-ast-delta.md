@@ -6,6 +6,8 @@ description: >
   just-the-docs pages that carry the provisional mark. Read before trusting a
   cached AST, before reviewing an incremental IG build, and before rendering
   anything from a cache.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/findings.schema.json
 ---
 
 # ig-ast-delta

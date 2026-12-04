@@ -6,6 +6,8 @@ description: >
   the `LAUNCH` and `EMR` enums, the scopes it requests per EHR vendor, how the
   redirect URI is computed, and where the token ends up. Written against a
   pinned upstream commit; read before wiring a launch page or a redirect page.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
 ---
 
 # smart-launch

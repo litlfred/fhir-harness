@@ -8,6 +8,8 @@ description: >
   mounting the IG Publisher's finished HTML — the JSON-only representation
   contract, navigation derived from sushi-config.yaml, and the LHS rail. Read
   before adding a representation, a menu entry, or a page kind.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/message.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # ig-render-jekyll

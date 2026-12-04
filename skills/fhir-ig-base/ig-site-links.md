@@ -8,6 +8,8 @@ description: >
   gate that keeps a generator from linking a page it does not write. Read
   before changing build-ig-site's relinking, gen-ig-pages' links, or before
   concluding an IG page's broken link is ours.
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # ig-site-links

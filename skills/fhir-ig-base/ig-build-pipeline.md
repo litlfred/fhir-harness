@@ -13,6 +13,8 @@ description: >
   IG repository, and before publishing an IG site.
 governs:
   - fhir-harness/fhir-ig-tools
+input: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/target.schema.json
+output: https://litlfred.github.io/folio-assistant/cat-harness/skills/shared/change-set.schema.json
 ---
 
 # ig-build-pipeline
