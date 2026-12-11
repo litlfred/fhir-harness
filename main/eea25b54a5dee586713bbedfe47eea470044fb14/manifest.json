@@ -1,0 +1,859 @@
+{
+  "$schema": "qa-reports-manifest/v1",
+  "key": "main/eea25b54a5dee586713bbedfe47eea470044fb14",
+  "source": "eea25b54a5dee586713bbedfe47eea470044fb14",
+  "written_at": "2026-12-11T14:30:39.972Z",
+  "producer": {
+    "run": "https://github.com/litlfred/fhir-harness/actions/runs/48802851588"
+  },
+  "roots": [
+    "fhir-harness/test/results"
+  ],
+  "payloadTree": "069ccd0f09dcf461e3d2e5609818d1fbe2a98547",
+  "files": 71,
+  "bytes": 269435,
+  "listing": [
+    {
+      "path": "fhir-harness/test/results/kg-qa.manifest.json",
+      "schema": "kg-qa-manifest/v1",
+      "axis": "kg"
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/collab/processes/content/ig-ast-delta-review.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_IgAstDeltaReview",
+      "counts": {
+        "pass": 31,
+        "fail": 4,
+        "na": 10,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/collab/processes/content/ig-incremental-build.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_IgIncremental",
+      "counts": {
+        "pass": 24,
+        "fail": 13,
+        "na": 8,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/collab/processes/content/l3-fhir-pipeline.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_L3Fhir",
+      "counts": {
+        "pass": 30,
+        "fail": 7,
+        "na": 8,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/processes/content/ig-ast-cache.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_IgAstCache",
+      "counts": {
+        "pass": 29,
+        "fail": 7,
+        "na": 9,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/processes/content/ig-release.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_IgRelease",
+      "counts": {
+        "pass": 30,
+        "fail": 6,
+        "na": 9,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/processes/content/questionnaire-wireframe-review.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_QuestionnaireWireframeReview",
+      "counts": {
+        "pass": 30,
+        "fail": 7,
+        "na": 8,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/processes/tools/ig-docs-site-compose.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "process:Process_IgDocsSiteCompose",
+      "counts": {
+        "pass": 28,
+        "fail": 5,
+        "na": 12,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/scenarios/fhir-modeller.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "role:fhir-modeller",
+      "counts": {
+        "pass": 6,
+        "fail": 0,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/scenarios/ig-publisher-service.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "role:ig-publisher-service",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/scenarios/kg.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "graph:kg",
+      "counts": {
+        "pass": 11,
+        "fail": 2,
+        "na": 17,
+        "unknown": 6
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/fhir-questionnaire-wireframe.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:fhir-questionnaire-wireframe",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/fhir-validation.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:fhir-validation",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/ig-publication.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-publication",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/ig-publisher-service-contract.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-publisher-service-contract",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/l3-fhir-authoring.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:l3-fhir-authoring",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/pcf-consent.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:pcf-consent",
+      "counts": {
+        "pass": 3,
+        "fail": 2,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/content/fhir-ig-authoring/terminology-management.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:terminology-management",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-client/fhir-client-operations.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:fhir-client-operations",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-client/smart-launch.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:smart-launch",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/fhir-ig-create.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:fhir-ig-create",
+      "counts": {
+        "pass": 3,
+        "fail": 2,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-ast-delta.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-ast-delta",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-binary-artefacts.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-binary-artefacts",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-build-pipeline.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-build-pipeline",
+      "counts": {
+        "pass": 2,
+        "fail": 3,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-content-qa.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-content-qa",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-publisher-fork.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-publisher-fork",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-publisher-reduction.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-publisher-reduction",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-render-jekyll.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-render-jekyll",
+      "counts": {
+        "pass": 3,
+        "fail": 2,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-site-links.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-site-links",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/fhir-ig-base/ig-site-theme.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "skill:ig-site-theme",
+      "counts": {
+        "pass": 4,
+        "fail": 1,
+        "na": 2,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/skills/requirements/req%3Afhir-validation.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "requirement:req:fhir-validation",
+      "counts": {
+        "pass": 3,
+        "fail": 1,
+        "na": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/build-ig-site.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:build-ig-site",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/check-translation-supplements.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:check-translation-supplements",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/check-wireframe-questionnaire.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:check-wireframe-questionnaire",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/fhir-cache-seed-npm.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:fhir-cache-seed-npm",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/fhir-core.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:fhir-core",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/fhir-package-mirror.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:fhir-package-mirror",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/fsh-cone.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:fsh-cone",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-artifact-jsonld.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-artifact-jsonld",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-diff.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-diff",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-export.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-export",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-incremental-build.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-incremental-build",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-jsonld.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-jsonld",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-list.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-list",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-measure-real-igs.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-measure-real-igs",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-pages.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-pages",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-plan.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-plan",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-refresh.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-refresh",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-render.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-render",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-ast-validity.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-ast-validity",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-binary-audit.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-binary-audit",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-cache.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-cache",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-index-build.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-index-build",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-page-render-qa.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-page-render-qa",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-pages.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-pages",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-publisher-i18n.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-publisher-i18n",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-release.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-release",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-repo-site.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-repo-site",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ig-site-data.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ig-site-data",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ingest-ig-menu.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ingest-ig-menu",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/ingest-ig-releases.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:ingest-ig-releases",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/jsonld-vocabularies.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:jsonld-vocabularies",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/logical-model-schemas.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:logical-model-schemas",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/pin-ig-terminology.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:pin-ig-terminology",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/sdc-checks.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:sdc-checks",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/stage-ig-sites.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:stage-ig-sites",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/strip-library-binaries.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:strip-library-binaries",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/strip-library-content.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:strip-library-content",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/terminology-index.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:terminology-index",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/kg-qa/tools/valueset-schemas.kg-qa.json",
+      "schema": "kg-qa/v1",
+      "axis": "kg",
+      "subject": "tool:valueset-schemas",
+      "counts": {
+        "pass": 5,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      }
+    },
+    {
+      "path": "fhir-harness/test/results/node-views/fhir-harness.node-views.qa.json",
+      "schema": "node-view-coverage/v1",
+      "axis": "site-build",
+      "counts": {
+        "pass": 0,
+        "unknown": 0
+      }
+    }
+  ]
+}
