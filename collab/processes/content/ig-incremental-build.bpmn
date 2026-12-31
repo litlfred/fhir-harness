@@ -24,7 +24,7 @@
                   exporter="folio-assistant" exporterVersion="1">
 
   <bpmn:import namespace="https://litlfred.github.io/folio-assistant/workflows" location="l3-fhir-pipeline.bpmn" importType="http://www.omg.org/spec/BPMN/20100524/MODEL" />
-  <bpmn:dataStore id="work-plan" name="Work plan (beans)"/>
+  <bpmn:dataStore id="work-plan" name="Work plan (work items)"/>
   <bpmn:collaboration id="Collaboration_IgIncremental">
     <bpmn:participant id="Participant_IgIncremental" name="Incremental IG build (review and publish)" processRef="Process_IgIncremental" />
   </bpmn:collaboration>
@@ -112,8 +112,8 @@
       <bpmn:outgoing>F04</bpmn:outgoing>
       <bpmn:outgoing>F04E</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="Task_LogEnvError" name="Log the environment error on the bean">
-      <bpmn:documentation>Exit 2 from restore: the cache store or the toolchain could not be reached. Record that on the change's bean, with the restore output, so the work plan says the build did not run and why. Check before creating — beans create is not idempotent.</bpmn:documentation>
+    <bpmn:task id="Task_LogEnvError" name="Log the environment error on the work item">
+      <bpmn:documentation>Exit 2 from restore: the cache store or the toolchain could not be reached. Record that on the change's work item, with the restore output, so the work plan says the build did not run and why. Check before creating — beans create is not idempotent.</bpmn:documentation>
       <bpmn:extensionElements>
         <bootstrap.processes:skill ref="todo-manager" />
         <cat-harness.processes:bean op="note" />
@@ -193,13 +193,13 @@
       <bpmn:outgoing>F10</bpmn:outgoing>
     </bpmn:serviceTask>
     <bpmn:exclusiveGateway id="Gateway_Valid" name="Valid?">
-      <bpmn:documentation>Answered by Task_Validate — the cone's resources checked against the warm validator. `yes` goes on to re-render the cone's records. `no` logs the findings on the change's bean and returns them to the author. A validator that could not start is could-not-determine and does not take `yes`.</bpmn:documentation>
+      <bpmn:documentation>Answered by Task_Validate — the cone's resources checked against the warm validator. `yes` goes on to re-render the cone's records. `no` logs the findings on the change's work item and returns them to the author. A validator that could not start is could-not-determine and does not take `yes`.</bpmn:documentation>
       <bpmn:incoming>F10</bpmn:incoming>
       <bpmn:outgoing>F11</bpmn:outgoing>
       <bpmn:outgoing>F13</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="Task_LogFindings" name="Log findings on the bean">
-      <bpmn:documentation>Validation failed: record the findings on the change's bean, so the work plan says what blocks it. Check before creating — beans create is not idempotent.</bpmn:documentation>
+    <bpmn:task id="Task_LogFindings" name="Log findings on the work item">
+      <bpmn:documentation>Validation failed: record the findings on the change's work item, so the work plan says what blocks it. Check before creating — beans create is not idempotent.</bpmn:documentation>
       <bpmn:extensionElements>
         <bootstrap.processes:skill ref="todo-manager" />
         <cat-harness.processes:bean op="note" />
@@ -259,13 +259,13 @@
       <bpmn:outgoing>F19</bpmn:outgoing>
     </bpmn:userTask>
     <bpmn:exclusiveGateway id="Gateway_QcPass" name="QC clean?">
-      <bpmn:documentation>Decided in the reviewer's QC gate (Task_Qa, `quality-control`) over qa.json, the aggregate of per-artefact outcomes, reading the cone's rows first. `no` files each QC finding as a bean, checking for an existing one first, and returns the findings to the author. `yes` goes on to deploy.</bpmn:documentation>
+      <bpmn:documentation>Decided in the reviewer's QC gate (Task_Qa, `quality-control`) over qa.json, the aggregate of per-artefact outcomes, reading the cone's rows first. `no` files each QC finding as a work item, checking for an existing one first, and returns the findings to the author. `yes` goes on to deploy.</bpmn:documentation>
       <bpmn:incoming>F19</bpmn:incoming>
       <bpmn:outgoing>F20</bpmn:outgoing>
       <bpmn:outgoing>F22</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="Task_QcBeans" name="File QC findings as beans">
-      <bpmn:documentation>QC failed on the aggregate: file each finding as a bean, so it is tracked on the work plan rather than lost in qa.json. Check for an existing bean before creating one.</bpmn:documentation>
+    <bpmn:task id="Task_QcBeans" name="File QC findings as work items">
+      <bpmn:documentation>QC failed on the aggregate: file each finding as a work item, so it is tracked on the work plan rather than lost in qa.json. Check for an existing work item before creating one.</bpmn:documentation>
       <bpmn:extensionElements>
         <bootstrap.processes:skill ref="todo-manager" />
         <cat-harness.processes:bean op="note" />
@@ -350,7 +350,7 @@
     <bpmn:sequenceFlow id="F25" name="main / release" sourceRef="Gateway_Path" targetRef="Task_Deploy" />
     <bpmn:sequenceFlow id="F26" sourceRef="Task_Deploy" targetRef="Task_Seed" />
     <bpmn:sequenceFlow id="F27" sourceRef="Task_Seed" targetRef="EndEvent_Published" />
-    <bpmn:dataStoreReference id="DSR_work_plan" name="Work plan (beans)" dataStoreRef="work-plan"/>
+    <bpmn:dataStoreReference id="DSR_work_plan" name="Work plan (work items)" dataStoreRef="work-plan"/>
   </bpmn:process>
 
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">

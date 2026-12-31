@@ -55,14 +55,14 @@ How an L3 FHIR Implementation Guide is authored in FSH, built with SUSHI, the va
 
 - Answered by the QC gates.
 - Call `workflow_complete` with `node: "Gateway_QcPass"` and `outcome` set to the label that holds:
-  - «no» → `Task_QcBeans` (File QC findings as beans)
+  - «no» → `Task_QcBeans` (File QC findings as work items)
   - «yes» → `Call_PublishStatements` (Publish extracted statements)
 
-### 5. File QC findings as beans (`Task_QcBeans`)
+### 5. File QC findings as work items (`Task_QcBeans`)
 
 - Who: the `FHIR modeller` lane (role `fhir-modeller`).
 - Skill: `todo-manager`.
-- What: Each QC finding becomes a bean on the work plan, which the modeller and the agents both see.
+- What: Each QC finding becomes a work item on the work plan, which the modeller and the agents both see.
 - Record it: `workflow_complete` with `node: "Task_QcBeans"`.
 - next: → `Task_AuthorFsh` (Author FSH profiles)
 

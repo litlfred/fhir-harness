@@ -1,3 +1,15 @@
+If you are working with an AI coding agent, you do not need to run these
+commands yourself — ask in plain English:
+
+> **You:** *"Build the IG AST (or restore the cached one), run a dry-run preview
+> of the harnessed site, and file [work items](https://litlfred.github.io/cat-harness/v0/ns/WorkItem)
+> for any validation or QA findings that need my review."*
+
+The agent handles layer mounting, AST caching, staging, and preview URLs for
+you.
+
+<details markdown="1"><summary><strong>Do it yourself — build the AST and stage the IG from the command line</strong></summary>
+
 From the IG repository's root. On a fresh clone the first command mounts the
 layers before it runs ([what you need installed](#prerequisites) says how):
 
@@ -27,3 +39,5 @@ Other ways to finish:
 
 You can skip step 1 when the IG's cache branch already holds an AST that is
 valid for your commit: the render restores it.
+
+</details>

@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ig-ast-delta-review\n"
-"POT-Creation-Date: 2026-11-01T11:34:43.811Z\n"
+"POT-Creation-Date: 2026-12-31T22:09:38.829Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language: zh\n"
@@ -156,7 +156,7 @@ msgstr ""
 
 #: ../fhir-harness/collab/processes/content/ig-ast-delta-review.bpmn:10
 #. Diagram label
-msgid "Work plan (beans)"
+msgid "Work plan (work items)"
 msgstr ""
 
 #: ../fhir-harness/collab/processes/content/ig-ast-delta-review.bpmn:114

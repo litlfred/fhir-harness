@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: l3-fhir-pipeline\n"
-"POT-Creation-Date: 2026-11-11T12:38:31.359Z\n"
+"POT-Creation-Date: 2026-12-31T22:09:38.839Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language: fr\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:108
 #. Diagram element documentation
-msgid "Answered by the QC gates. `no` files the findings as beans; `yes` goes on to the IG Publisher build."
+msgid "Answered by the QC gates. `no` files the findings as work items; `yes` goes on to the IG Publisher build."
 msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:94
@@ -46,7 +46,7 @@ msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:114
 #. Diagram element documentation
-msgid "Each QC finding becomes a bean on the work plan, which the modeller and the agents both see."
+msgid "Each QC finding becomes a work item on the work plan, which the modeller and the agents both see."
 msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:24
@@ -66,7 +66,7 @@ msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:113
 #. Diagram label
-msgid "File QC findings as beans"
+msgid "File QC findings as work items"
 msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:27
@@ -171,7 +171,7 @@ msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:42
 #. Diagram element documentation
-msgid "Two jobs share this lane. Task_Sushi and Task_Validate turn FSH into validated FHIR JSON and loop back to the modeller lane on failure with no bean filed: re-running compile-and-validate is cheap. Task_IgPublisher runs only once Lane_Qc has passed, and its output is what Lane_PubMgr publishes."
+msgid "Two jobs share this lane. Task_Sushi and Task_Validate turn FSH into validated FHIR JSON and loop back to the modeller lane on failure with no work item filed: re-running compile-and-validate is cheap. Task_IgPublisher runs only once Lane_Qc has passed, and its output is what Lane_PubMgr publishes."
 msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:85
@@ -186,7 +186,7 @@ msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:22
 #. Diagram label
-msgid "Work plan (beans)"
+msgid "Work plan (work items)"
 msgstr ""
 
 #: ../fhir-harness/collab/processes/content/l3-fhir-pipeline.bpmn:68
