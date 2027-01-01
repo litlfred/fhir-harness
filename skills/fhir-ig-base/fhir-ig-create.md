@@ -326,7 +326,8 @@ is drawn, 4.2 and 4.3 are the owner's lane and 4.1 is the agent's, with
 1. **Creating a repository because the request said "new".** "A new IG" is
    not "a new repository". Ask.
 2. **Running `init-folio --instance` inside a harnessed repository** for an
-   in-repo IG. It writes `AGENTS.md`, `.mcp.json`, a beans store and a
+   in-repo IG. It writes `AGENTS.md`, `.mcp.json`, a
+   [work-item](https://litlfred.github.io/cat-harness/v0/ns/WorkItem) store (`beans/`) and a
    session hook into a subdirectory. `--staged` is the in-repo mode.
 3. **Hard-coding a publisher's identity here.** Template, chrome and
    publication target belong to a harness above this one.

@@ -7,7 +7,7 @@
                   xmlns:cat-harness.processes="https://litlfred.github.io/cat-harness/0.1.0/processes/ns/"
                   id="Definitions_Process_IgAstDeltaReview" targetNamespace="https://litlfred.github.io/folio-assistant/workflows"
                   exporter="folio-assistant" exporterVersion="1">
-  <bpmn:dataStore id="work-plan" name="Work plan (beans)"/>
+  <bpmn:dataStore id="work-plan" name="Work plan (work items)"/>
   <bpmn:collaboration id="Collaboration_Process_IgAstDeltaReview">
     <bpmn:participant id="Participant_Process_IgAstDeltaReview" name="Is the incremental IG AST what a full build would have produced?" processRef="Process_IgAstDeltaReview"/>
   </bpmn:collaboration>
@@ -118,7 +118,7 @@ WHAT IT DOES NOT CLAIM. A clean review says the delta is explained, not that the
     <bpmn:sequenceFlow id="Flow_7" sourceRef="GW_Explained" targetRef="End_Accepted" name="yes"/>
     <bpmn:sequenceFlow id="Flow_8" sourceRef="GW_Explained" targetRef="Task_FileCoupling" name="no"/>
     <bpmn:sequenceFlow id="Flow_9" sourceRef="Task_FileCoupling" targetRef="End_FullBuild"/>
-    <bpmn:dataStoreReference id="DSR_work_plan" name="Work plan (beans)" dataStoreRef="work-plan"/>
+    <bpmn:dataStoreReference id="DSR_work_plan" name="Work plan (work items)" dataStoreRef="work-plan"/>
   </bpmn:process>
   <bpmndi:BPMNDiagram id="Diagram_Process_IgAstDeltaReview">
     <bpmndi:BPMNPlane id="Plane_Process_IgAstDeltaReview" bpmnElement="Collaboration_Process_IgAstDeltaReview">

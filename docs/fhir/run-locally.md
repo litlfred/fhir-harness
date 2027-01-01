@@ -106,6 +106,18 @@ into its `.github/` and set `"cat": "bun .github/cat.ts"`.
 
 [✎ Edit](https://github.com/litlfred/fhir-harness/edit/main/docs/source/fhir-run-locally/the-one-command.md){: .fa-node-edit title="Edit docs/source/fhir-run-locally/the-one-command.md" data-fa-link="edit" data-src="docs/source/fhir-run-locally/the-one-command.md" data-repo="litlfred/fhir-harness" } <span class="fa-qa-badges"><button type="button" class="fa-qa-badge fa-qa-pending fa-qa-fam-block" lang="en" dir="ltr" data-qa-family="block" data-qa-key="the-one-command.block" data-qa-label="Content QA" data-qa-noun="block" data-qa-src="{{ '/assets/qa/fhir-harness/fhir-run-locally/the-one-command.block.json' | relative_url }}" data-qa-index="{{ '/assets/qa/fhir-harness/fhir-run-locally/qa-index.json' | relative_url }}" aria-expanded="false" aria-busy="true" title="Content QA: loading the verdict…" aria-label="Content QA: loading the verdict…"><span class="fa-qa-tag">QA</span><span class="fa-qa-glyph" aria-hidden="true">…</span></button> <button type="button" class="fa-qa-badge fa-qa-pending fa-qa-fam-translation" lang="en" dir="ltr" data-qa-family="translation" data-qa-key="the-one-command.translation" data-qa-label="Translation QA" data-qa-noun="block" data-qa-src="{{ '/assets/qa/fhir-harness/fhir-run-locally/the-one-command.translation.json' | relative_url }}" data-qa-index="{{ '/assets/qa/fhir-harness/fhir-run-locally/qa-index.json' | relative_url }}" aria-expanded="false" aria-busy="true" title="Translation QA: loading the verdict…" aria-label="Translation QA: loading the verdict…"><span class="fa-qa-tag">TR</span><span class="fa-qa-glyph" aria-hidden="true">…</span></button></span>
 
+If you are working with an AI coding agent, you do not need to run these
+commands yourself — ask in plain English:
+
+> **You:** *"Build the IG AST (or restore the cached one), run a dry-run preview
+> of the harnessed site, and file [work items](https://litlfred.github.io/cat-harness/v0/ns/WorkItem)
+> for any validation or QA findings that need my review."*
+
+The agent handles layer mounting, AST caching, staging, and preview URLs for
+you.
+
+<details markdown="1"><summary><strong>Do it yourself — build the AST and stage the IG from the command line</strong></summary>
+
 From the IG repository's root. On a fresh clone the first command mounts the
 layers before it runs ([what you need installed](#prerequisites) says how):
 
@@ -135,6 +147,8 @@ Other ways to finish:
 
 You can skip step 1 when the IG's cache branch already holds an AST that is
 valid for your commit: the render restores it.
+
+</details>
 
 ## Step by step
 {: #step-by-step data-fa-label="sec:run-locally-step-by-step" }

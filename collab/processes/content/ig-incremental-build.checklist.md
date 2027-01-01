@@ -26,7 +26,7 @@ An incremental build for a FHIR Implementation Guide: compile, validate and re-r
 - Call `workflow_complete` with `node: "Gateway_Restore"` and `outcome` set to the label that holds:
   - «yes» → `Task_Cone` (Compute the cone of the change)
   - «no» → `Task_FullBuild` (Full publisher build)
-  - «environment error» → `Task_LogEnvError` (Log the environment error on the bean)
+  - «environment error» → `Task_LogEnvError` (Log the environment error on the work item)
 
 ### 2. Compute the cone of the change (`Task_Cone`)
 
@@ -44,7 +44,7 @@ An incremental build for a FHIR Implementation Guide: compile, validate and re-r
 - Record it: `workflow_complete` with `node: "Task_FullBuild"`.
 - next: → `Task_Qa` (Run QC gates on the aggregate QA)
 
-### 4. Log the environment error on the bean (`Task_LogEnvError`)
+### 4. Log the environment error on the work item (`Task_LogEnvError`)
 
 - Who: the `FHIR modeller / PR author (person + authoring agent)` lane (role `fhir-modeller`).
 - Skill: `todo-manager`.
@@ -84,7 +84,7 @@ An incremental build for a FHIR Implementation Guide: compile, validate and re-r
 
 - Decided in the reviewer's QC gate (Task_Qa, `quality-control`) over qa.json, the aggregate of per-artefact outcomes, reading the cone's rows first.
 - Call `workflow_complete` with `node: "Gateway_QcPass"` and `outcome` set to the label that holds:
-  - «no» → `Task_QcBeans` (File QC findings as beans)
+  - «no» → `Task_QcBeans` (File QC findings as work items)
   - «yes» → `Gateway_Path` (PR branch, or main / release?)
 
 ### 8. SUSHI on the restricted tank (`Task_Sushi`)
@@ -95,11 +95,11 @@ An incremental build for a FHIR Implementation Guide: compile, validate and re-r
 - Record it: `workflow_complete` with `node: "Task_Sushi"`.
 - next: → `Task_ContextLoad` (Load or reuse the warm context)
 
-### 9. File QC findings as beans (`Task_QcBeans`)
+### 9. File QC findings as work items (`Task_QcBeans`)
 
 - Who: the `FHIR modeller / PR author (person + authoring agent)` lane (role `fhir-modeller`).
 - Skill: `todo-manager`.
-- What: QC failed on the aggregate: file each finding as a bean, so it is tracked on the work plan rather than lost in qa.json.
+- What: QC failed on the aggregate: file each finding as a work item, so it is tracked on the work plan rather than lost in qa.json.
 - Record it: `workflow_complete` with `node: "Task_QcBeans"`.
 - next: → `EndEvent_FindingsQc` (Findings back to the author)
 
@@ -162,18 +162,18 @@ An incremental build for a FHIR Implementation Guide: compile, validate and re-r
 
 - Answered by Task_Validate — the cone's resources checked against the warm validator.
 - Call `workflow_complete` with `node: "Gateway_Valid"` and `outcome` set to the label that holds:
-  - «no» → `Task_LogFindings` (Log findings on the bean)
+  - «no» → `Task_LogFindings` (Log findings on the work item)
   - «yes» → `Task_Render` (Re-render the cone's records (fhir_narrative · skip lists))
 
 ## Done — IG site published, cache seeded (`EndEvent_Published`)
 
 - The instance completes here. `workflow_next` then reports nothing enabled — that, not this line, is the record of completion.
 
-### 15. Log findings on the bean (`Task_LogFindings`)
+### 15. Log findings on the work item (`Task_LogFindings`)
 
 - Who: the `FHIR modeller / PR author (person + authoring agent)` lane (role `fhir-modeller`).
 - Skill: `todo-manager`.
-- What: Validation failed: record the findings on the change's bean, so the work plan says what blocks it.
+- What: Validation failed: record the findings on the change's work item, so the work plan says what blocks it.
 - Record it: `workflow_complete` with `node: "Task_LogFindings"`.
 - next: → `EndEvent_Findings` (Findings back to the author)
 

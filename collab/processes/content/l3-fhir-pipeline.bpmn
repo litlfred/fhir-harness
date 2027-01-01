@@ -19,7 +19,7 @@
                   targetNamespace="https://litlfred.github.io/folio-assistant/workflows"
                   exporter="folio-assistant" exporterVersion="1">
 
-  <bpmn:dataStore id="work-plan" name="Work plan (beans)"/>
+  <bpmn:dataStore id="work-plan" name="Work plan (work items)"/>
   <bpmn:collaboration id="Collaboration_L3Fhir">
     <bpmn:participant id="Participant_L3Fhir" name="FHIR IG — source model to published IG" processRef="Process_L3Fhir" />
   </bpmn:collaboration>
@@ -39,7 +39,7 @@
         <bpmn:flowNodeRef>Task_QcBeans</bpmn:flowNodeRef>
       </bpmn:lane>
       <bpmn:lane id="Lane_Build" name="Build pipeline — SUSHI · validator · IG Publisher">
-        <bpmn:documentation>Two jobs share this lane. Task_Sushi and Task_Validate turn FSH into validated FHIR JSON and loop back to the modeller lane on failure with no bean filed: re-running compile-and-validate is cheap. Task_IgPublisher runs only once Lane_Qc has passed, and its output is what Lane_PubMgr publishes.</bpmn:documentation>
+        <bpmn:documentation>Two jobs share this lane. Task_Sushi and Task_Validate turn FSH into validated FHIR JSON and loop back to the modeller lane on failure with no work item filed: re-running compile-and-validate is cheap. Task_IgPublisher runs only once Lane_Qc has passed, and its output is what Lane_PubMgr publishes.</bpmn:documentation>
         <bpmn:extensionElements><bootstrap.processes:role ref="build-pipeline"/></bpmn:extensionElements>
         <bpmn:flowNodeRef>Task_Sushi</bpmn:flowNodeRef>
         <bpmn:flowNodeRef>Task_Validate</bpmn:flowNodeRef>
@@ -105,13 +105,13 @@
       <bpmn:outgoing>C08</bpmn:outgoing>
     </bpmn:userTask>
     <bpmn:exclusiveGateway id="Gateway_QcPass" name="QC clean?">
-      <bpmn:documentation>Answered by the QC gates. `no` files the findings as beans; `yes` goes on to the IG Publisher build.</bpmn:documentation>
+      <bpmn:documentation>Answered by the QC gates. `no` files the findings as work items; `yes` goes on to the IG Publisher build.</bpmn:documentation>
       <bpmn:incoming>C08</bpmn:incoming>
       <bpmn:outgoing>C09</bpmn:outgoing>
       <bpmn:outgoing>C11</bpmn:outgoing>
     </bpmn:exclusiveGateway>
-    <bpmn:task id="Task_QcBeans" name="File QC findings as beans">
-      <bpmn:documentation>Each QC finding becomes a bean on the work plan, which the modeller and the agents both see.</bpmn:documentation>
+    <bpmn:task id="Task_QcBeans" name="File QC findings as work items">
+      <bpmn:documentation>Each QC finding becomes a work item on the work plan, which the modeller and the agents both see.</bpmn:documentation>
       <bpmn:extensionElements>
         <bootstrap.processes:skill ref="todo-manager" />
         <cat-harness.processes:bean op="note" />
@@ -165,7 +165,7 @@
     <bpmn:sequenceFlow id="C11b" sourceRef="Call_PublishStatements" targetRef="Task_IgPublisher" />
     <bpmn:sequenceFlow id="C12" sourceRef="Task_IgPublisher" targetRef="Task_PublishIg" />
     <bpmn:sequenceFlow id="C13" sourceRef="Task_PublishIg" targetRef="EndEvent_IgPublished" />
-    <bpmn:dataStoreReference id="DSR_work_plan" name="Work plan (beans)" dataStoreRef="work-plan"/>
+    <bpmn:dataStoreReference id="DSR_work_plan" name="Work plan (work items)" dataStoreRef="work-plan"/>
   </bpmn:process>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Collaboration_L3Fhir">
