@@ -42,6 +42,34 @@ The `terminologist` role carries this skill and `clinical-sme` does not: they
 are different judgements. A clinician rules on whether the *concept* is right;
 the terminologist rules on whether the *code* denotes it.
 
+## Light or deep: naming a terminology, or holding its content
+
+[`ingestion-depth`](../../../../cat-harness/library/skills/library-core/ingestion-depth.md)
+applied to terminology:
+
+| depth | what the graph holds | how a code is answered |
+|---|---|---|
+| **light** | the terminology server's address, or a code system's canonical URL, version, publisher and licence | it is not; the reader is told where to ask |
+| **deep, by reference** | value sets and bindings by canonical URL and version | the server resolves it when asked (`$validate-code`, `$lookup`, `$expand`) |
+| **deep, imported** | the codes themselves | offline, from the stored copy |
+
+Two imports exist here. They answer different questions, so name the one used:
+
+- **The IG Publisher's terminology cache** (`input-cache/txcache/`, with
+  `output-ast/expansions.json`), read into an index by the Tool
+  `terminology-index`. It holds what the build **asked for**, not the code
+  system. A code missing from it was not looked up; that is no evidence that the
+  code does not exist.
+- **A published IG's own code systems at a pinned version**, written by the
+  Tool `pin-ig-terminology`. A code missing from it is a checked miss for that
+  IG at that version.
+
+Refer when the current answer is wanted, or when the code system's licence does
+not permit a copy (check SNOMED CT and LOINC before publishing one). Import
+when a page or a check must answer offline, or must give the same answer next
+year. Record which server and version an imported expansion came from, and
+refresh it with the build that made it.
+
 ## Do not invent a code
 
 If no code in the target standard denotes the concept, the answer is
